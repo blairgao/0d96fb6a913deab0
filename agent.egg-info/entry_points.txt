@@ -1,0 +1,2 @@
+[console_scripts]
+neon = agent.neon.cli:main
